@@ -1,0 +1,201 @@
+Year,Month,State,City,Tourist_Type,Visitors,Country,Revenue,Season
+2023,February,Andhra Pradesh,Visakhapatnam,International,45103,India,9110806,Winter
+2023,January,Goa,Panaji,International,83936,UK,29545472,Winter
+2023,December,Tamil Nadu,Chennai,Domestic,37622,Australia,14371604,Winter
+2023,April,Rajasthan,Jaipur,Domestic,93395,India,19612950,Summer
+2023,July,Tamil Nadu,Chennai,Domestic,23342,UK,4481664,Monsoon
+2023,December,Himachal Pradesh,Shimla,Domestic,97260,India,14102700,Winter
+2023,September,Tamil Nadu,Chennai,Domestic,98083,Australia,17654940,Monsoon
+2023,May,Rajasthan,Jaipur,International,5416,UK,1196936,Summer
+2023,August,Andhra Pradesh,Visakhapatnam,International,8081,India,2537434,Monsoon
+2023,August,Andhra Pradesh,Visakhapatnam,Domestic,41750,Australia,17660250,Monsoon
+2023,October,Maharashtra,Mumbai,International,68627,India,9470526,Winter
+2023,September,Rajasthan,Jaipur,International,21787,UK,5708194,Monsoon
+2023,August,Andhra Pradesh,Visakhapatnam,Domestic,5436,India,2359224,Monsoon
+2023,March,Kerala,Kochi,Domestic,56049,Germany,5997243,Summer
+2023,February,Rajasthan,Jaipur,Domestic,8559,UK,1626210,Winter
+2023,March,Andhra Pradesh,Visakhapatnam,Domestic,64267,Germany,18637430,Summer
+2023,November,Uttarakhand,Dehradun,Domestic,68598,Canada,16943706,Winter
+2023,December,Andhra Pradesh,Visakhapatnam,Domestic,18955,UK,8719300,Winter
+2023,July,Uttarakhand,Dehradun,International,66111,USA,8329986,Monsoon
+2023,July,Andhra Pradesh,Visakhapatnam,Domestic,92096,India,16669376,Monsoon
+2023,January,Kerala,Kochi,Domestic,71858,Germany,18323790,Winter
+2023,June,Himachal Pradesh,Shimla,Domestic,95899,USA,41716065,Monsoon
+2023,July,Maharashtra,Mumbai,International,87923,Canada,39389504,Monsoon
+2023,August,Andhra Pradesh,Visakhapatnam,Domestic,29803,Germany,8970703,Monsoon
+2023,April,Goa,Panaji,International,28755,UK,12680955,Summer
+2023,September,Karnataka,Bangalore,International,48109,Germany,21841486,Monsoon
+2023,December,Karnataka,Bangalore,International,45868,Australia,11696340,Winter
+2023,October,Delhi,New Delhi,Domestic,99919,Australia,48160958,Winter
+2023,August,Himachal Pradesh,Shimla,Domestic,50049,USA,12862593,Monsoon
+2023,May,Karnataka,Bangalore,International,38736,Australia,6159024,Summer
+2023,April,Karnataka,Bangalore,Domestic,28962,USA,9731232,Summer
+2023,October,Uttarakhand,Dehradun,International,36269,UK,7797835,Winter
+2023,January,Kerala,Kochi,Domestic,72700,Germany,27044400,Winter
+2023,January,Himachal Pradesh,Shimla,International,6964,Germany,1323160,Winter
+2023,July,Rajasthan,Jaipur,International,10983,USA,3997812,Monsoon
+2023,October,Rajasthan,Jaipur,International,37469,India,11952611,Winter
+2023,January,Himachal Pradesh,Shimla,Domestic,98270,Germany,46186900,Winter
+2023,October,Goa,Panaji,Domestic,63090,USA,17665200,Winter
+2023,February,Rajasthan,Jaipur,Domestic,79459,USA,16527472,Winter
+2023,January,Karnataka,Bangalore,Domestic,78608,Canada,8411056,Winter
+2023,December,Maharashtra,Mumbai,International,82008,UK,11645136,Winter
+2023,May,Rajasthan,Jaipur,Domestic,81568,Canada,25612352,Summer
+2023,January,Tamil Nadu,Chennai,International,80722,India,27203314,Winter
+2023,May,Kerala,Kochi,Domestic,36521,USA,5003377,Summer
+2023,February,Andhra Pradesh,Visakhapatnam,Domestic,93453,USA,16073916,Winter
+2023,June,Himachal Pradesh,Shimla,Domestic,69600,USA,25334400,Monsoon
+2023,February,Uttarakhand,Dehradun,International,79399,Australia,25248882,Winter
+2023,October,Rajasthan,Jaipur,Domestic,74612,USA,20518300,Winter
+2023,September,Uttarakhand,Dehradun,International,83516,Germany,31569048,Monsoon
+2023,February,Delhi,New Delhi,Domestic,86091,Canada,11191830,Winter
+2023,February,Maharashtra,Mumbai,Domestic,66326,USA,7295860,Winter
+2023,May,Tamil Nadu,Chennai,International,63230,USA,28263810,Summer
+2023,January,Uttarakhand,Dehradun,Domestic,16721,USA,4598275,Winter
+2023,December,Karnataka,Bangalore,Domestic,88104,Canada,20528232,Winter
+2023,February,Maharashtra,Mumbai,Domestic,68355,Australia,23582475,Winter
+2023,December,Uttarakhand,Dehradun,International,99147,USA,37080978,Winter
+2023,April,Andhra Pradesh,Visakhapatnam,Domestic,55275,USA,8567625,Summer
+2023,August,Himachal Pradesh,Shimla,International,26945,USA,9026575,Monsoon
+2023,July,Tamil Nadu,Chennai,Domestic,97120,Canada,20298080,Monsoon
+2023,January,Andhra Pradesh,Visakhapatnam,Domestic,60615,Canada,24488460,Winter
+2023,September,Kerala,Kochi,Domestic,55275,Australia,8401800,Monsoon
+2023,May,Karnataka,Bangalore,Domestic,57762,USA,26917092,Summer
+2023,December,Maharashtra,Mumbai,International,44722,Germany,19498792,Winter
+2023,February,Tamil Nadu,Chennai,Domestic,66165,Canada,6881160,Winter
+2023,December,Himachal Pradesh,Shimla,International,42712,India,14778352,Winter
+2023,December,Andhra Pradesh,Visakhapatnam,International,51979,UK,11383401,Winter
+2023,December,Maharashtra,Mumbai,International,48202,UK,6266260,Winter
+2023,November,Delhi,New Delhi,Domestic,35659,USA,6846528,Winter
+2023,June,Maharashtra,Mumbai,International,27950,USA,6903650,Monsoon
+2023,October,Uttarakhand,Dehradun,Domestic,93384,Canada,31283640,Winter
+2023,February,Kerala,Kochi,Domestic,42725,UK,16021875,Winter
+2023,November,Goa,Panaji,International,55731,Germany,11424855,Winter
+2023,November,Tamil Nadu,Chennai,Domestic,46335,UK,14502855,Winter
+2023,April,Kerala,Kochi,Domestic,83171,UK,28194969,Summer
+2023,November,Tamil Nadu,Chennai,International,85418,India,38950608,Winter
+2023,October,Maharashtra,Mumbai,International,14031,India,5893020,Winter
+2023,September,Karnataka,Bangalore,International,26361,Canada,5298561,Monsoon
+2023,September,Kerala,Kochi,International,19141,Canada,7503272,Monsoon
+2023,February,Goa,Panaji,Domestic,7907,UK,2965125,Winter
+2023,January,Maharashtra,Mumbai,Domestic,27976,Germany,6574360,Winter
+2023,April,Kerala,Kochi,International,93378,Germany,44261172,Summer
+2023,January,Kerala,Kochi,Domestic,22834,UK,3562104,Winter
+2023,February,Andhra Pradesh,Visakhapatnam,International,69913,Australia,27266070,Winter
+2023,February,Andhra Pradesh,Visakhapatnam,Domestic,62300,UK,14702800,Winter
+2023,August,Rajasthan,Jaipur,Domestic,76203,India,18060111,Monsoon
+2023,July,Uttarakhand,Dehradun,Domestic,94389,Australia,41247993,Monsoon
+2023,July,Andhra Pradesh,Visakhapatnam,Domestic,72661,USA,35967195,Monsoon
+2023,February,Rajasthan,Jaipur,Domestic,58940,Germany,29352120,Winter
+2023,July,Delhi,New Delhi,International,48871,Germany,6939682,Monsoon
+2023,November,Uttarakhand,Dehradun,International,18303,India,4026660,Winter
+2023,June,Delhi,New Delhi,Domestic,88695,Germany,18093780,Monsoon
+2023,November,Kerala,Kochi,International,88978,Germany,31320256,Winter
+2023,August,Karnataka,Bangalore,Domestic,41335,Australia,12193825,Monsoon
+2023,May,Rajasthan,Jaipur,International,15047,Canada,7087137,Summer
+2023,May,Maharashtra,Mumbai,Domestic,82764,India,23173920,Summer
+2023,September,Himachal Pradesh,Shimla,Domestic,12730,Australia,2495080,Monsoon
+2023,December,Rajasthan,Jaipur,Domestic,96481,Germany,46889766,Winter
+2023,June,Himachal Pradesh,Shimla,International,42540,Germany,7019100,Monsoon
+2023,October,Goa,Panaji,Domestic,98393,USA,10429658,Winter
+2023,May,Tamil Nadu,Chennai,Domestic,55879,Germany,20507593,Summer
+2023,June,Delhi,New Delhi,International,76497,Canada,18971256,Monsoon
+2023,May,Himachal Pradesh,Shimla,International,42873,India,5659236,Summer
+2023,October,Tamil Nadu,Chennai,International,74572,USA,12602668,Winter
+2023,April,Goa,Panaji,International,25855,USA,6903285,Summer
+2023,April,Andhra Pradesh,Visakhapatnam,Domestic,90612,UK,36426024,Summer
+2023,June,Tamil Nadu,Chennai,International,29595,Canada,11838000,Monsoon
+2023,March,Andhra Pradesh,Visakhapatnam,International,19455,Canada,2101140,Summer
+2023,April,Karnataka,Bangalore,Domestic,17154,India,4631580,Summer
+2023,January,Goa,Panaji,Domestic,98831,India,46252908,Winter
+2023,February,Maharashtra,Mumbai,Domestic,11918,USA,3301286,Winter
+2023,July,Himachal Pradesh,Shimla,Domestic,52945,USA,16783565,Monsoon
+2023,December,Karnataka,Bangalore,International,30940,USA,6095180,Winter
+2023,June,Himachal Pradesh,Shimla,Domestic,30144,India,9676224,Monsoon
+2023,September,Kerala,Kochi,International,88376,Canada,37206296,Monsoon
+2023,September,Goa,Panaji,International,96359,Germany,15610158,Monsoon
+2023,September,Andhra Pradesh,Visakhapatnam,International,61569,India,10158885,Monsoon
+2023,July,Tamil Nadu,Chennai,International,49578,UK,9766866,Monsoon
+2023,December,Rajasthan,Jaipur,Domestic,95623,UK,28782523,Winter
+2023,October,Himachal Pradesh,Shimla,International,28102,Canada,4833544,Winter
+2023,December,Himachal Pradesh,Shimla,International,75700,USA,28009000,Winter
+2023,October,Karnataka,Bangalore,Domestic,13624,Canada,1893736,Winter
+2023,March,Uttarakhand,Dehradun,Domestic,17096,UK,3350816,Summer
+2023,November,Maharashtra,Mumbai,International,93480,Germany,19911240,Winter
+2023,December,Himachal Pradesh,Shimla,International,10754,India,4613466,Winter
+2023,May,Tamil Nadu,Chennai,Domestic,89645,Canada,33527230,Summer
+2023,April,Goa,Panaji,Domestic,27972,Germany,8391600,Summer
+2023,August,Karnataka,Bangalore,Domestic,63517,Germany,21659297,Monsoon
+2023,September,Kerala,Kochi,International,31569,India,6882042,Monsoon
+2023,February,Karnataka,Bangalore,International,41926,Australia,9768758,Winter
+2023,October,Andhra Pradesh,Visakhapatnam,Domestic,87615,UK,38200140,Winter
+2023,April,Delhi,New Delhi,Domestic,93164,Canada,34470680,Summer
+2023,June,Delhi,New Delhi,Domestic,20149,Canada,9026752,Monsoon
+2023,January,Kerala,Kochi,Domestic,13325,UK,5449925,Winter
+2023,November,Andhra Pradesh,Visakhapatnam,International,87706,Australia,16401022,Winter
+2023,December,Delhi,New Delhi,International,12484,UK,1835148,Winter
+2023,April,Kerala,Kochi,Domestic,24492,UK,7592520,Summer
+2023,August,Delhi,New Delhi,Domestic,96851,Australia,18014286,Monsoon
+2023,March,Himachal Pradesh,Shimla,Domestic,75211,Canada,17072897,Summer
+2023,January,Goa,Panaji,International,92060,Germany,12980460,Winter
+2023,March,Andhra Pradesh,Visakhapatnam,International,35010,Australia,3501000,Summer
+2023,December,Kerala,Kochi,Domestic,74417,Canada,19720505,Winter
+2023,April,Karnataka,Bangalore,International,19564,Australia,6436556,Summer
+2023,October,Kerala,Kochi,International,81476,Canada,35116156,Winter
+2023,January,Delhi,New Delhi,Domestic,7083,USA,750798,Winter
+2023,February,Karnataka,Bangalore,Domestic,42795,Canada,5691735,Winter
+2023,May,Himachal Pradesh,Shimla,Domestic,65800,India,15726200,Summer
+2023,January,Himachal Pradesh,Shimla,Domestic,57605,India,5818105,Winter
+2023,November,Uttarakhand,Dehradun,Domestic,25205,UK,7863960,Winter
+2023,November,Karnataka,Bangalore,International,70713,Germany,7283439,Winter
+2023,November,Tamil Nadu,Chennai,Domestic,19075,USA,8125950,Winter
+2023,March,Delhi,New Delhi,Domestic,57963,Australia,23590941,Summer
+2023,October,Himachal Pradesh,Shimla,International,28909,Germany,11592509,Winter
+2023,August,Himachal Pradesh,Shimla,International,93356,Canada,43223828,Monsoon
+2023,November,Karnataka,Bangalore,International,21471,India,3005940,Winter
+2023,December,Uttarakhand,Dehradun,Domestic,23182,Canada,8600522,Winter
+2023,July,Andhra Pradesh,Visakhapatnam,Domestic,7355,Germany,934085,Monsoon
+2023,September,Andhra Pradesh,Visakhapatnam,Domestic,78432,Australia,31137504,Monsoon
+2023,December,Rajasthan,Jaipur,Domestic,29815,India,4919475,Winter
+2023,June,Karnataka,Bangalore,International,86892,Australia,30846660,Monsoon
+2023,December,Maharashtra,Mumbai,Domestic,65910,Australia,22013940,Winter
+2023,April,Rajasthan,Jaipur,Domestic,35814,UK,3760470,Summer
+2023,January,Kerala,Kochi,International,64170,USA,11165580,Winter
+2023,June,Delhi,New Delhi,Domestic,43354,Canada,17081476,Monsoon
+2023,September,Uttarakhand,Dehradun,Domestic,30407,UK,10885706,Monsoon
+2023,July,Rajasthan,Jaipur,Domestic,9933,Australia,2185260,Monsoon
+2023,May,Andhra Pradesh,Visakhapatnam,Domestic,69738,UK,7950132,Summer
+2023,February,Andhra Pradesh,Visakhapatnam,Domestic,5528,India,989512,Winter
+2023,June,Tamil Nadu,Chennai,International,90768,USA,13342896,Monsoon
+2023,August,Delhi,New Delhi,International,34082,Canada,11690126,Monsoon
+2023,December,Maharashtra,Mumbai,Domestic,32466,Australia,13116264,Winter
+2023,August,Goa,Panaji,Domestic,92258,India,31921268,Monsoon
+2023,May,Karnataka,Bangalore,International,41010,UK,15132690,Summer
+2023,November,Karnataka,Bangalore,International,56448,Germany,28167552,Winter
+2023,June,Kerala,Kochi,Domestic,62637,UK,24365793,Monsoon
+2023,August,Delhi,New Delhi,International,79766,Canada,9093324,Monsoon
+2023,October,Tamil Nadu,Chennai,Domestic,90926,USA,29732802,Winter
+2023,January,Maharashtra,Mumbai,International,22978,Canada,7582740,Winter
+2023,September,Maharashtra,Mumbai,International,27449,Germany,9579701,Monsoon
+2023,April,Goa,Panaji,International,74945,Germany,14989000,Summer
+2023,April,Delhi,New Delhi,Domestic,94454,India,29375194,Summer
+2023,June,Rajasthan,Jaipur,International,95828,Canada,22902892,Monsoon
+2023,February,Maharashtra,Mumbai,Domestic,39432,India,4140360,Winter
+2023,March,Rajasthan,Jaipur,Domestic,99416,Canada,44637784,Summer
+2023,September,Uttarakhand,Dehradun,International,53507,Canada,14286369,Monsoon
+2023,July,Himachal Pradesh,Shimla,Domestic,51614,USA,21110126,Monsoon
+2023,May,Uttarakhand,Dehradun,International,30877,Australia,12196415,Summer
+2023,January,Delhi,New Delhi,International,53833,Germany,16580564,Winter
+2023,December,Maharashtra,Mumbai,Domestic,86539,Germany,18952041,Winter
+2023,January,Goa,Panaji,Domestic,81650,USA,24903250,Winter
+2023,December,Tamil Nadu,Chennai,Domestic,97111,Australia,40203954,Winter
+2023,April,Andhra Pradesh,Visakhapatnam,Domestic,89554,Canada,23015378,Summer
+2023,July,Delhi,New Delhi,Domestic,93415,Germany,39140885,Monsoon
+2023,June,Andhra Pradesh,Visakhapatnam,International,34107,India,7094256,Monsoon
+2023,September,Tamil Nadu,Chennai,International,14835,Australia,4717530,Monsoon
+2023,September,Goa,Panaji,Domestic,18957,Australia,2066313,Monsoon
+2023,May,Andhra Pradesh,Visakhapatnam,Domestic,85790,UK,12868500,Summer
+2023,May,Karnataka,Bangalore,Domestic,34615,USA,10696035,Summer
+2023,October,Karnataka,Bangalore,Domestic,13358,Canada,2431156,Winter
+2023,March,Karnataka,Bangalore,Domestic,43410,Canada,12632310,Summer
+2023,May,Delhi,New Delhi,International,81878,Germany,32178054,Summer
